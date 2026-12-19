@@ -1,5 +1,4 @@
-#This code is new
-#Check in linter
+
 from flask import Flask, render_template
 app = Flask(__name__)
 
